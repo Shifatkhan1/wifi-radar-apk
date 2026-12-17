@@ -13,8 +13,8 @@
 
     <application
         android:allowBackup="true"
-        android:label="WiFi Radar &amp; Hotspot Pro"
-        android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar">
+        android:label="WiFi Radar Pro"
+        android:theme="@style/Theme.AppCompat.NoActionBar">
         <activity
             android:name=".MainActivity"
             android:exported="true">
