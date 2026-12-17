@@ -12,6 +12,8 @@
         android:usesPermissionFlags="neverForLocation" />
 
     <application
+        android:icon="@drawable/ic_launcher"
+android:roundIcon="@drawable/ic_launcher"
         android:allowBackup="true"
         android:label="WiFi Radar Pro"
         android:theme="@style/Theme.AppCompat.NoActionBar">
